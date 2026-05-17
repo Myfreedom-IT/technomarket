@@ -1,0 +1,443 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: rgb(224, 223, 223);
+}
+
+img {
+  max-width: 100%;
+}
+
+header .container {
+  max-width: 1109px;
+  display: flex;
+  margin: auto;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header {
+  padding: 20px 0 20px 0;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 65px;
+}
+
+.choose {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.choose button {
+  border: none;
+  background-color: transparent;
+}
+
+.header-like {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.menu {
+  display: none;
+}
+
+main .container {
+  max-width: 1109px;
+  margin: auto;
+}
+
+.black {
+  background-color: black;
+  border-radius: 50px;
+  width: 100%;
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+
+.black-text h2 {
+  color: white;
+  max-width: 285px;
+  margin: auto;
+}
+
+.black-text {
+  width: 60%;
+}
+
+.black-img {
+  position: relative;
+  bottom: -7px;
+}
+
+.case {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 95px;
+  flex-wrap: wrap;
+}
+
+.yel {
+  background-color: white;
+  padding: 25px 0px 50px 0px;
+  box-shadow: 0 0 10px grey;
+  border-radius: 25px;
+  text-align: center;
+  width: 31%;
+}
+
+.headphones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 67px;
+  margin-bottom: 55px;
+  flex-wrap: wrap;
+}
+
+.ear {
+  background-color: white;
+  padding: 15px 22px 32px 22px;
+  box-shadow: 0 0 10px grey;
+  border-radius: 25px;
+  width: 31%;
+}
+
+.likes2 {
+  text-align: left;
+}
+
+.headpho {
+  min-height: 237px;
+  text-align: center;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+}
+
+.star2 {
+  margin-top: 25px;
+}
+
+.wirelesshead {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.money {
+  color: #ffa542;
+}
+
+.container-wrapper {
+  max-width: 1110px;
+  margin: auto;
+  border-radius: 30px;
+  background-color: #ffffff;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  box-shadow: 0px 0px 20px 0px #0000001a;
+  margin-top: 20px;
+  position: relative;
+}
+
+.wraplog {
+  position: absolute;
+  right: 25px;
+  z-index: 9;
+}
+
+.wraplike {
+  position: absolute;
+  left: 25px;
+  z-index: 9;
+}
+
+.wrapprice {
+  position: absolute;
+  right: 25px;
+  bottom: 20px;
+  color: #ffa542;
+}
+
+.thumbs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.thumbs img {
+  width: 284px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.thumbs img:hover {
+  transform: scale(1.1);
+}
+
+.name {
+  padding: 0 0 0 35px;
+  font-weight: 500;
+}
+
+.characteristic {
+  background-color: #ffffff;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  box-shadow: 0px 0px 20px 0px #0000001a;
+  position: relative;
+  z-index: 2;
+}
+
+.description {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  padding: 20px;
+}
+
+.padding {
+  padding-top: 23px;
+  display: flex;
+  margin-bottom: 19px;
+}
+
+.characteristic-description {
+  border-radius: 15px;
+  background-color: #f9f9f9;
+  box-shadow: 0px 0px 20px 0px #0000001a;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  position: relative;
+  z-index: 1;
+}
+
+.complect{
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    color: #1C1C27;
+    margin-left: 22.58px;
+    padding: 20px 0 20px 0;
+}
+
+.buy button,
+.busket button {
+  background-color: #101010;
+  color: #ffffff;
+  border: none;
+  width: 254px;
+  height: 45px;
+  border-radius: 10px;
+  font-family: Montserrat;
+  font-size: 15px;
+  box-shadow: 0px 0px 15px 0px #00000080;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.left-col{
+    width: 75%;
+}
+
+.right-col{
+    width: 25%;
+}
+
+.busket-img {
+  width: 20px;
+  height: auto;
+}
+
+.button {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 40px;
+}
+
+footer .container {
+  max-width: 1109px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 30px 30px 30px 30px;
+  box-shadow: 0 0 10px grey;
+  border-radius: 25px 25px 0 0;
+  background-color: #ffffff;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.footp {
+  padding: 0 0 10px 0;
+}
+
+.langu {
+  display: flex;
+  padding-top: 30px;
+  justify-content: space-between;
+}
+
+.langu p:hover {
+  color: #ffa542;
+}
+
+.footm {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+@media (max-width: 1120px) {
+  header .container,
+  main .container,
+  footer .container {
+    max-width: 95%;
+  }
+}
+
+@media (max-width: 992px) {
+    .container, .container-wrapper {
+        max-width: 95%;
+    }
+
+    .left-col {
+        width: 65%;
+    }
+
+    .right-col {
+        width: 35%;
+    }
+
+    .thumbs img {
+        width: 45%;
+    }
+}
+
+@media (max-width: 761px) {
+  .yel,
+  .ear {
+    width: 46%;
+  }
+  .case,
+  .headphones,
+  .wirelesshead {
+    justify-content: center;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 601px) {
+  .yel,
+  .ear {
+    width: 70%;
+  }
+  .black-text {
+    width: 40%;
+    padding-left: 20px;
+    text-align: left;
+  }
+  .black-img {
+    right: -50px;
+    bottom: -5px;
+  }
+  .black-img img {
+    width: 140px;
+  }
+  footer .container div {
+    width: 45%;
+  }
+  .footm {
+    order: 1;
+  }
+  .footpa,
+  .footlang {
+    order: 2;
+    margin-top: 10px;
+  }
+  .langu {
+    gap: 10px;
+  }
+   .padding {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .left-col, .right-col {
+        width: 100%; 
+    }
+
+    .logo {
+        margin: 0 auto; 
+    }
+
+    .name {
+        text-align: center; 
+        margin-left: 0;
+    }
+
+    .button {
+        padding: 0; 
+        align-items: center;
+        display: block;
+    }
+
+    .buy button, .busket button {
+        display: block;
+        width: 100%; 
+        margin-bottom: 10px;
+    }
+
+    .img-footer {
+        justify-content: center;
+        margin-left: 0;
+        margin-bottom: 30px;
+    }
+    
+    .thumbs img {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 420px) {
+  .black-text {
+    width: 45%;
+    padding: 20px 0 20px 25px;
+  }
+  .header-like {
+    display: none;
+  }
+  .menu {
+    display: block;
+    width: 50px;
+  }
+  .black-img {
+    bottom: -25px;
+    right: -28px;
+  }
+}
